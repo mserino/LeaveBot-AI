@@ -1,0 +1,9 @@
+node_modules/
+.pnpm-store/
+.mastra/
+.env
+.env.*
+!.env.example
+coverage/
+dist/
+*.log
