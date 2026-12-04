@@ -5,15 +5,19 @@
   "type": "module",
   "scripts": {
     "dev": "mastra dev",
-    "test": "vitest run",
-    "test:watch": "vitest",
-    "typecheck": "tsc --noEmit"
+    "test": "vitest run tests/pto-request-schema.test.ts tests/knowledge",
+    "test:watch": "vitest tests/pto-request-schema.test.ts tests/knowledge",
+    "typecheck": "tsc --noEmit",
+    "knowledge": "node src/knowledge/cli.ts",
+    "test:integration": "vitest run tests/integration"
   },
   "engines": {
     "node": ">=24"
   },
   "dependencies": {
+    "@huggingface/transformers": "4.3.2",
     "@mastra/core": "latest",
+    "@mastra/libsql": "1.33.0",
     "zod": "latest"
   },
   "devDependencies": {
